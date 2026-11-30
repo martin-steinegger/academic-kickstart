@@ -894,3 +894,765 @@ section#research .method-links img {
         padding: 1.5rem;
     }
 }
+
+/* ---------- Marv field-guide page (/marv/) ---------- */
+section#marv .article-style {
+    max-width: 880px;
+    margin: 0 auto;
+}
+
+section#marv .marv-hero {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid var(--aqlab-border);
+}
+
+section#marv .marv-hero-art {
+    flex: 0 0 320px;
+}
+
+section#marv .marv-hero-art img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+}
+
+section#marv .marv-hero-text {
+    flex: 1;
+    min-width: 0;
+}
+
+section#marv .marv-eyebrow,
+section#marv .marv-note-label,
+section#marv .marv-card dt,
+section#marv .marv-grid-no {
+    font-family: "Roboto Condensed", "Roboto", "Nanum Gothic", sans-serif;
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--aqlab-muted);
+}
+
+section#marv h1 {
+    font-size: 4.5rem;
+    line-height: 1;
+    margin: 0.5rem 0 0.25rem;
+}
+
+section#marv h1 .marv-h1-sub {
+    font-size: 1.5rem;
+    color: var(--aqlab-muted);
+}
+
+section#marv .marv-species {
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-size: 1.35rem;
+    color: var(--red);
+    margin-bottom: 1.75rem;
+}
+
+section#marv .marv-card {
+    margin: 0;
+    border-top: 1px solid var(--aqlab-border);
+}
+
+section#marv .marv-card > div {
+    display: flex;
+    gap: 1rem;
+    padding: 0.55rem 0;
+    border-bottom: 1px solid var(--aqlab-border);
+}
+
+section#marv .marv-card dt {
+    flex: 0 0 7.5rem;
+    font-weight: 400;
+    padding-top: 0.2rem;
+}
+
+section#marv .marv-card dd {
+    margin: 0;
+}
+
+section#marv .marv-note {
+    display: flex;
+    gap: 2rem;
+    padding: 2.25rem 0;
+    border-bottom: 1px solid var(--aqlab-border);
+}
+
+section#marv .marv-note-label {
+    flex: 0 0 7.5rem;
+    padding-top: 0.35rem;
+}
+
+section#marv .marv-note p {
+    flex: 1;
+    margin: 0;
+    font-size: 1.1rem;
+    line-height: 1.75;
+}
+
+section#marv #marv3d {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1.08;
+}
+
+section#marv #marv3d img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+section#marv #marv3d canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    cursor: grab;
+    touch-action: pan-y;
+}
+
+section#marv #marv3d canvas:active {
+    cursor: grabbing;
+}
+
+section#marv #marv3d.is-live img,
+section#marv .marv-hint {
+    display: none;
+}
+
+section#marv #marv3d.is-live + .marv-hint {
+    display: block;
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--aqlab-muted);
+    margin-top: 0.25rem;
+}
+
+section#marv .marv-sightings-intro {
+    border-bottom: 0;
+    padding-bottom: 0;
+}
+
+section#marv .marv-grid {
+    list-style: none;
+    padding: 0;
+    margin: 2rem 0 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+section#marv .marv-grid li {
+    margin: 0;
+}
+
+section#marv .marv-grid img.marv-pixel {
+    image-rendering: pixelated;
+    padding: 1.5rem 0;
+}
+
+section#marv .marv-grid a {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 0.9rem;
+    border: 1px solid var(--aqlab-border);
+    border-radius: 6px;
+    text-decoration: none;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+section#marv .marv-grid a:hover,
+section#marv .marv-grid a:focus {
+    border-color: var(--red);
+    transform: translateY(-2px);
+}
+
+section#marv .marv-grid img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    margin: 0.5rem 0 0.75rem;
+}
+
+section#marv .marv-grid-name {
+    font-weight: 500;
+    margin-top: auto;
+}
+
+@media (max-width: 767px) {
+    section#marv .marv-hero {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5rem;
+    }
+
+    section#marv .marv-hero-text {
+        width: 100%;
+    }
+
+    section#marv .marv-hero-art {
+        flex: 0 0 auto;
+        width: 220px;
+    }
+
+    section#marv h1 {
+        font-size: 3.25rem;
+    }
+
+    section#marv .marv-note {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    section#marv .marv-note-label {
+        flex: 0 0 auto;
+    }
+
+    section#marv .marv-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    section#marv .marv-grid a {
+        transition: none;
+    }
+}
+
+/* Fold-your-own section */
+section#marv .marv-note-body {
+    flex: 1;
+    min-width: 0;
+}
+
+section#marv .marv-note-body p {
+    margin: 0 0 1.5rem;
+}
+
+section#marv .marv-fold-figs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+    max-width: 34rem;
+    margin-bottom: 1.75rem;
+}
+
+section#marv .marv-fold-fig {
+    display: flex;
+    flex-direction: column;
+    padding: 0.75rem;
+    border: 1px solid var(--aqlab-border);
+    border-radius: 6px;
+    background: #fff;
+    color: var(--aqlab-muted);
+    text-decoration: none;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+section#marv .marv-fold-fig:hover {
+    border-color: var(--red);
+    transform: translateY(-2px);
+}
+
+section#marv .marv-fold-fig img {
+    width: 100%;
+    height: 240px;
+    object-fit: contain;
+    margin: 0 0 0.6rem;
+}
+
+section#marv .marv-fold-fig span {
+    font-family: 'Roboto Condensed', sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+section#marv .marv-fold-steps {
+    margin: 0 0 1.5rem;
+    padding-left: 1.4rem;
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+section#marv .marv-fold-steps li {
+    margin-bottom: 0.35rem;
+    padding-left: 0.3rem;
+}
+
+section#marv .marv-fold-download {
+    display: inline-block;
+    padding: 0.55rem 1.1rem;
+    border: 1px solid var(--red);
+    border-radius: 4px;
+    color: var(--red);
+    font-family: 'Roboto Condensed', sans-serif;
+    font-size: 0.9rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+section#marv .marv-fold-download:hover {
+    background: var(--red);
+    color: #fff;
+}
+
+@media (max-width: 767px) {
+    section#marv .marv-fold-fig img {
+        height: 170px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    section#marv .marv-fold-fig {
+        transition: none;
+    }
+}
+
+section#marv .marv-fold-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1rem;
+}
+
+section#marv .marv-fold-video {
+    color: var(--red);
+    font-family: 'Roboto Condensed', sans-serif;
+    font-size: 0.9rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+section#marv .marv-fold-video::after {
+    content: " \2197";
+}
+
+section#marv .marv-note-body p.marv-fold-lead {
+    margin-bottom: 0.75rem;
+}
+
+section#marv .marv-fold-videoplayer {
+    display: block;
+    width: 100%;
+    max-width: 34rem;
+    aspect-ratio: 16 / 9;
+    margin: 0 0 1.75rem;
+    border: 1px solid var(--aqlab-border);
+    border-radius: 6px;
+    background: #000;
+}
+
+/* Marv CV */
+section#marv .marv-download3d {
+    display: inline-block;
+    margin-top: 0.6rem;
+    color: var(--red);
+    font-family: 'Roboto Condensed', sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+section#marv .marv-cv {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+section#marv .marv-cv li {
+    display: grid;
+    grid-template-columns: 3.5rem 84px minmax(0, 1fr);
+    gap: 1.25rem;
+    align-items: center;
+    padding: 0.9rem 0;
+    border-bottom: 1px solid var(--aqlab-border);
+}
+
+section#marv .marv-cv li:first-child {
+    padding-top: 0;
+}
+
+section#marv .marv-cv li:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+}
+
+section#marv .marv-cv-year {
+    color: var(--aqlab-muted);
+    font-family: 'Roboto Condensed', sans-serif;
+    font-size: 0.95rem;
+    letter-spacing: 0.08em;
+}
+
+section#marv .marv-cv-img {
+    width: 84px;
+    height: 84px;
+    margin: 0;
+    object-fit: contain;
+}
+
+section#marv .marv-cv-name {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: inherit;
+}
+
+section#marv .marv-cv-name:hover {
+    color: var(--red);
+}
+
+section#marv .marv-cv-text p {
+    margin: 0.15rem 0 0;
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+@media (max-width: 767px) {
+    section#marv .marv-cv li {
+        grid-template-columns: 64px minmax(0, 1fr);
+        gap: 0.9rem;
+    }
+
+    section#marv .marv-cv-year {
+        grid-column: 1 / -1;
+        margin-bottom: -0.5rem;
+    }
+
+    section#marv .marv-cv-img {
+        width: 64px;
+        height: 64px;
+    }
+}
+
+/* Marv CV: dates left, entry in the middle, small logo right */
+section#marv .marv-download3d {
+    display: block;
+    text-align: center;
+}
+
+section#marv .marv-cv li {
+    grid-template-columns: 4rem minmax(0, 1fr) 52px;
+    gap: 1.25rem;
+    align-items: start;
+    padding: 1rem 0;
+}
+
+section#marv .marv-cv-year {
+    padding-top: 0.2rem;
+    color: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+section#marv .marv-cv-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.1rem 0.75rem;
+}
+
+section#marv .marv-cv-name {
+    font-size: 1.1rem;
+}
+
+section#marv .marv-cv-role {
+    color: var(--aqlab-muted);
+    font-family: 'Roboto Condensed', sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+section#marv .marv-cv-text p {
+    font-size: 1rem;
+}
+
+section#marv .marv-cv-img {
+    width: 52px;
+    height: 52px;
+}
+
+@media (max-width: 767px) {
+    section#marv .marv-cv li {
+        grid-template-columns: minmax(0, 1fr) 44px;
+        gap: 0.4rem 0.9rem;
+    }
+
+    section#marv .marv-cv-year {
+        grid-column: 1 / -1;
+        margin-bottom: 0;
+        padding-top: 0;
+    }
+
+    section#marv .marv-cv-img {
+        width: 44px;
+        height: 44px;
+    }
+}
+
+/* Marv CV document */
+section#marv .marv-cvdoc {
+    margin-bottom: 3rem;
+}
+
+section#marv .marv-cvh {
+    margin: 2.75rem 0 0.5rem;
+    padding-bottom: 0.45rem;
+    border-bottom: 2px solid currentColor;
+    font-family: 'Roboto Condensed', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+section#marv .marv-cvprofile {
+    margin: 1rem 0 0;
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+section#marv .marv-cvrow {
+    display: grid;
+    grid-template-columns: 9.5rem minmax(0, 1fr);
+    gap: 1.5rem;
+    padding: 0.85rem 0;
+    border-bottom: 1px solid var(--aqlab-border);
+}
+
+section#marv .marv-cvrow:last-child,
+section#marv .marv-cvrow:has(+ .marv-cvh) {
+    border-bottom: 0;
+}
+
+section#marv .marv-cvdate {
+    padding-top: 0.15rem;
+    color: var(--aqlab-muted);
+    font-size: 0.95rem;
+    font-variant-numeric: tabular-nums;
+}
+
+section#marv .marv-cvhead {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+section#marv .marv-cvtitle {
+    font-size: 1.08rem;
+    font-weight: 700;
+}
+
+section#marv .marv-cvorg {
+    margin-left: 0.6rem;
+    color: var(--red);
+    font-style: italic;
+}
+
+section#marv .marv-cvlogo {
+    flex: 0 0 auto;
+    width: 40px;
+    height: 40px;
+    margin: -0.15rem 0 0;
+    object-fit: contain;
+}
+
+section#marv .marv-cvbody p,
+section#marv .marv-cvbody ul {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+section#marv .marv-cvbody ul {
+    margin-top: 0.2rem;
+    padding-left: 1.15rem;
+}
+
+section#marv .marv-cvbody li {
+    margin: 0;
+}
+
+@media (max-width: 767px) {
+    section#marv .marv-cvrow {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0.15rem;
+    }
+}
+
+/* Marv CV: set on a sheet of paper, tighter entries, smaller logos */
+section#marv .marv-cvdoc {
+    max-width: 52rem;
+    margin: 3rem auto;
+    padding: 2.5rem 3rem 3rem;
+    border: 1px solid var(--aqlab-border);
+    border-radius: 4px;
+    background: #fff;
+    box-shadow: 0 10px 30px rgba(20, 20, 30, 0.07);
+}
+
+section#marv .marv-cvdoc .marv-cvh:first-child {
+    margin-top: 0;
+}
+
+section#marv .marv-cvh {
+    margin-top: 2.25rem;
+    border-bottom-width: 1px;
+    color: var(--red);
+    font-size: 0.9rem;
+}
+
+section#marv .marv-cvrow {
+    grid-template-columns: 8.5rem minmax(0, 1fr);
+    gap: 1.25rem;
+    padding: 0.65rem 0;
+    border-bottom: 0;
+}
+
+section#marv .marv-cvdate {
+    font-size: 0.9rem;
+}
+
+section#marv .marv-cvhead {
+    align-items: center;
+}
+
+section#marv .marv-cvtitle {
+    font-size: 1rem;
+}
+
+section#marv .marv-cvorg::before {
+    content: "· ";
+    color: var(--aqlab-muted);
+    font-style: normal;
+}
+
+section#marv .marv-cvorg {
+    margin-left: 0.4rem;
+}
+
+section#marv img.marv-cvlogo {
+    display: block;
+    width: 36px;
+    height: 36px;
+    max-width: 36px;
+    margin: 0;
+}
+
+section#marv .marv-cvbody p,
+section#marv .marv-cvbody ul {
+    font-size: 0.95rem;
+    line-height: 1.55;
+}
+
+section#marv .marv-cvprofile {
+    font-size: 1rem;
+}
+
+@media (max-width: 767px) {
+    section#marv .marv-cvdoc {
+        margin: 2rem 0;
+        padding: 1.5rem 1.25rem 2rem;
+    }
+}
+
+/* Marv CV: medium logos, beside the whole entry */
+section#marv .marv-cvbody {
+    position: relative;
+}
+
+section#marv .marv-cvbody:has(.marv-cvlogo) {
+    min-height: 64px;
+    padding-right: 84px;
+}
+
+section#marv img.marv-cvlogo {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 64px;
+    height: 64px;
+    max-width: 64px;
+}
+
+@media (max-width: 767px) {
+    section#marv .marv-cvbody:has(.marv-cvlogo) {
+        min-height: 48px;
+        padding-right: 60px;
+    }
+
+    section#marv img.marv-cvlogo {
+        width: 48px;
+        height: 48px;
+        max-width: 48px;
+    }
+}
+
+/* Marv CV: logos a bit bigger (80px) */
+section#marv .marv-cvbody:has(.marv-cvlogo) {
+    min-height: 80px;
+    padding-right: 100px;
+}
+
+section#marv img.marv-cvlogo {
+    width: 80px;
+    height: 80px;
+    max-width: 80px;
+}
+
+@media (max-width: 767px) {
+    section#marv .marv-cvbody:has(.marv-cvlogo) {
+        min-height: 56px;
+        padding-right: 68px;
+    }
+
+    section#marv img.marv-cvlogo {
+        width: 56px;
+        height: 56px;
+        max-width: 56px;
+    }
+}
+
+/* Marv CV: logos bigger again (96px) */
+section#marv .marv-cvbody:has(.marv-cvlogo) {
+    min-height: 96px;
+    padding-right: 116px;
+}
+
+section#marv img.marv-cvlogo {
+    width: 96px;
+    height: 96px;
+    max-width: 96px;
+}
+
+@media (max-width: 767px) {
+    section#marv .marv-cvbody:has(.marv-cvlogo) {
+        min-height: 64px;
+        padding-right: 76px;
+    }
+
+    section#marv img.marv-cvlogo {
+        width: 64px;
+        height: 64px;
+        max-width: 64px;
+    }
+}
+
+/* Marv sightings: artist credit under each drawing */
+section#marv .marv-grid-artist {
+    display: block;
+    font-size: 0.75rem;
+    line-height: 1.3;
+    color: var(--aqlab-muted);
+}

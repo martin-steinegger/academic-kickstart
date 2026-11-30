@@ -40,6 +40,8 @@
   {{ with site.GetPage (printf "/authors/%s" (path.Base (path.Split .Path).Dir)) }}
     {{ $link = .RelPermalink }}
   {{ end }}
+  {{/* A profile can point somewhere else (e.g. Marv's own page). */}}
+  {{ with .Params.profile_url }}{{ $link = . | relLangURL }}{{ end }}
   {{/* Tag each person with their group so the shuffle script keeps groups separate. */}}
   <div class="col-12 col-sm-auto people-person" data-people-group="{{ $group }}">
     {{ $src := "" }}

@@ -1,0 +1,31 @@
+{{ define "main" }}
+{{/* Marv's field-guide page. Story text and the list of sightings live in
+     content/<lang>/marv/index.md; the 3D Marv is static/js/marv3d.js. */}}
+<section id="marv" class="home-section">
+  <div class="container">
+    <div class="article-style">
+      {{ .Content }}
+
+      <div class="marv-note marv-sightings-intro">
+        <div class="marv-note-label">{{ .Params.sightings_label }}</div>
+        <p>{{ .Params.sightings_text }}</p>
+      </div>
+      <ul class="marv-grid">
+        {{ range $i, $s := .Params.sightings }}
+        {{ $src := printf "img/marv/%s" $s.img | relURL }}
+        <li>
+          <a href="{{ $src }}" data-fancybox="marv" data-caption="{{ $s.caption }}{{ with $s.artist }} · {{ $.Params.artist_label | default "Drawn by" }} {{ . }}{{ end }}">
+            <span class="marv-grid-no">No. {{ printf "%02d" (add $i 1) }}</span>
+            <img src="{{ $src }}" alt="{{ $s.caption }}" loading="lazy"{{ if $s.pixel }} class="marv-pixel"{{ end }}>
+            <span class="marv-grid-name">{{ $s.caption }}</span>
+            {{ with $s.artist }}<span class="marv-grid-artist">{{ . }}</span>{{ end }}
+          </a>
+        </li>
+        {{ end }}
+      </ul>
+    </div>
+  </div>
+</section>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" crossorigin="anonymous" defer></script>
+<script src="{{ "js/marv3d.js" | relURL }}" defer></script>
+{{ end }}
