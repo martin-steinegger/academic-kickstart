@@ -126,7 +126,7 @@ sightings_text = "그동안 여러 작가가 마브를 그렸고, 그릴 때마�
 <div class="marv-hero">
 <div class="marv-hero-art">
 <div id="marv3d" data-label="서 있는 마브"><img src="/img/marv/classic.webp" alt="서 있는 마브"></div>
-<div class="marv-hint">드래그해서 돌려 보세요 · 톡 치면 인사합니다</div>
+<div class="marv-hint">드래그해서 돌려 보세요. 톡 치면 인사합니다</div>
 <a class="marv-download3d" href="/models/marv.glb" download="marv.glb">3D 모델 내려받기 (.glb)</a>
 </div>
 <div class="marv-hero-text">
@@ -146,7 +146,7 @@ sightings_text = "그동안 여러 작가가 마브를 그렸고, 그릴 때마�
 <p class="marv-cvprofile"><em>M. Marvellous</em> 종의 연구실 마스코트. 줄여서 마브입니다. 로켓을 타고 단백질 서열을 검색하는 일로 시작해, 단백질 구조의 우주를 날아다녔고, 지금은 RNA 위에서 파도를 탑니다.</p>
 
 <h2 class="marv-cvh">경력</h2>
-<div class="marv-cvrow"><div class="marv-cvdate">2017 – 현재</div><div class="marv-cvbody"><div class="marv-cvhead"><div><span class="marv-cvtitle">서열 검색 담당</span><a class="marv-cvorg" href="https://github.com/soedinglab/MMseqs2" target="_blank" rel="noopener">MMseqs2</a></div><img class="marv-cvlogo" width="96" height="96" src="/img/marv/rocket2.webp" alt="" loading="lazy"></div><ul><li>방대한 단백질·핵산 서열을 검색하고 군집화합니다.</li><li>그것도 빠르게 하며, 그 뒤로 느려진 적이 없습니다.</li></ul></div></div>
+<div class="marv-cvrow"><div class="marv-cvdate">2017 – 현재</div><div class="marv-cvbody"><div class="marv-cvhead"><div><span class="marv-cvtitle">서열 검색 담당</span><a class="marv-cvorg" href="https://github.com/soedinglab/MMseqs2" target="_blank" rel="noopener">MMseqs2</a></div><img class="marv-cvlogo" width="96" height="96" src="/img/marv/rocket2.webp" alt="" loading="lazy"></div><ul><li>방대한 단백질과 핵산 서열을 검색하고 군집화합니다.</li><li>그것도 빠르게 하며, 그 뒤로 느려진 적이 없습니다.</li></ul></div></div>
 <div class="marv-cvrow"><div class="marv-cvdate">2018 – 현재</div><div class="marv-cvbody"><div class="marv-cvhead"><div><span class="marv-cvtitle">군집화 전문가</span><a class="marv-cvorg" href="https://github.com/soedinglab/MMseqs2" target="_blank" rel="noopener">Linclust</a></div><img class="marv-cvlogo" width="96" height="96" src="/img/marv/linclust.webp" alt="" loading="lazy"></div><ul><li>방대한 서열을 선형 시간에 군집화합니다. 서열이 두 배가 되면 일도 두 배일 뿐, 네 배가 되지 않습니다.</li></ul></div></div>
 <div class="marv-cvrow"><div class="marv-cvdate">2019 – 현재</div><div class="marv-cvbody"><div class="marv-cvhead"><div><span class="marv-cvtitle">단백질 조립 담당</span><a class="marv-cvorg" href="https://github.com/soedinglab/plass" target="_blank" rel="noopener">Plass</a></div><img class="marv-cvlogo" width="96" height="96" src="/img/marv/plass.webp" alt="" loading="lazy"></div><ul><li>복잡한 환경에서 나온 짧은 리드를 단백질로 이어 붙입니다.</li></ul></div></div>
 <div class="marv-cvrow"><div class="marv-cvdate">2020 – 현재</div><div class="marv-cvbody"><div class="marv-cvhead"><div><span class="marv-cvtitle">오염 서열 단속관</span><a class="marv-cvorg" href="https://github.com/steineggerlab/conterminator" target="_blank" rel="noopener">Conterminator</a></div><img class="marv-cvlogo" width="96" height="96" src="/img/marv/conterminator.webp" alt="" loading="lazy"></div><ul><li>공개 데이터베이스를 뒤져 엉뚱한 계(kingdom)로 분류된 서열을 찾았습니다.</li><li>꽤 많이 나왔습니다.</li></ul></div></div>
@@ -178,8 +178,8 @@ sightings_text = "그동안 여러 작가가 마브를 그렸고, 그릴 때마�
 <div class="marv-note-body">
 <p>마브는 납작한 종이로도 있습니다. 도안 두 장을 인쇄하고 가위와 풀, 약간의 인내심만 있으면 키 15 cm의 마브가 로켓과 함께 여러분의 책상 위에 서 있게 됩니다. 종이 마브는 홍콩 작가 <a href="https://www.youtube.com/@Pepatiger" target="_blank" rel="noopener">pepasweet</a>이 만들었고, Carlos Chau가 연구실에 선물해 주었습니다. 고맙습니다!</p>
 <div class="marv-fold-figs">
-<a class="marv-fold-fig" href="/img/marv/papercraft-sheet1.jpg" data-fancybox="marv-fold" data-caption="도안 1: 완성 모습과 로켓"><img src="/img/marv/papercraft-sheet1.jpg" alt="첫 번째 도안: 로켓 옆에 선 완성된 종이 마브 사진과 로켓 부품" loading="lazy"><span>도안 1 · 로켓</span></a>
-<a class="marv-fold-fig" href="/img/marv/papercraft-sheet2.jpg" data-fancybox="marv-fold" data-caption="도안 2: 마브"><img src="/img/marv/papercraft-sheet2.jpg" alt="두 번째 도안: 종이 마브의 부품(머리, 귀, 얼굴, 털, 목, 몸통, 팔, 꼬리)" loading="lazy"><span>도안 2 · 마브</span></a>
+<a class="marv-fold-fig" href="/img/marv/papercraft-sheet1.jpg" data-fancybox="marv-fold" data-caption="도안 1: 완성 모습과 로켓"><img src="/img/marv/papercraft-sheet1.jpg" alt="첫 번째 도안: 로켓 옆에 선 완성된 종이 마브 사진과 로켓 부품" loading="lazy"><span>도안 1: 로켓</span></a>
+<a class="marv-fold-fig" href="/img/marv/papercraft-sheet2.jpg" data-fancybox="marv-fold" data-caption="도안 2: 마브"><img src="/img/marv/papercraft-sheet2.jpg" alt="두 번째 도안: 종이 마브의 부품(머리, 귀, 얼굴, 털, 목, 몸통, 팔, 꼬리)" loading="lazy"><span>도안 2: 마브</span></a>
 </div>
 <p class="marv-fold-lead">조립 순서는 28초짜리 영상에서 볼 수 있습니다.</p>
 <video class="marv-fold-videoplayer" controls playsinline preload="metadata" poster="/img/marv/papercraft-video-poster.jpg" aria-label="영상: 종이 마브를 부품별로 조립하는 과정">

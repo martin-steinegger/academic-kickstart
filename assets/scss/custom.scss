@@ -1533,13 +1533,13 @@ section#marv .marv-cvtitle {
 }
 
 section#marv .marv-cvorg::before {
-    content: "· ";
+    content: ", ";
     color: var(--aqlab-muted);
     font-style: normal;
 }
 
 section#marv .marv-cvorg {
-    margin-left: 0.4rem;
+    margin-left: 0;
 }
 
 section#marv img.marv-cvlogo {

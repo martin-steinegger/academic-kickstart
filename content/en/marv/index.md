@@ -125,7 +125,7 @@ sightings_text = "Over the years, several artists have drawn Marv, each a little
 <div class="marv-hero">
 <div class="marv-hero-art">
 <div id="marv3d" data-label="Marv, standing"><img src="/img/marv/classic.webp" alt="Marv, standing"></div>
-<div class="marv-hint">Drag to turn · tap to say hello</div>
+<div class="marv-hint">Drag to turn, tap to say hello</div>
 <a class="marv-download3d" href="/models/marv.glb" download="marv.glb">Download the 3D model (.glb)</a>
 </div>
 <div class="marv-hero-text">
@@ -177,8 +177,8 @@ sightings_text = "Over the years, several artists have drawn Marv, each a little
 <div class="marv-note-body">
 <p>Marv also comes flat. Print the two sheets, and with scissors, glue and some patience a 15 cm Marv will be standing on your own desk, rocket included. The paper Marv was made by the Hong Kong artist <a href="https://www.youtube.com/@Pepatiger" target="_blank" rel="noopener">pepasweet</a> and given to the lab as a gift by Carlos Chau. Thank you!</p>
 <div class="marv-fold-figs">
-<a class="marv-fold-fig" href="/img/marv/papercraft-sheet1.jpg" data-fancybox="marv-fold" data-caption="Sheet 1: the finished model and the rocket"><img src="/img/marv/papercraft-sheet1.jpg" alt="First sheet: a photo of the finished paper Marv next to its rocket, and the cut-out parts of the rocket" loading="lazy"><span>Sheet 1 · Rocket</span></a>
-<a class="marv-fold-fig" href="/img/marv/papercraft-sheet2.jpg" data-fancybox="marv-fold" data-caption="Sheet 2: Marv"><img src="/img/marv/papercraft-sheet2.jpg" alt="Second sheet: the cut-out parts of a paper Marv: head, ears, face, fur, neck, body, arms and tail" loading="lazy"><span>Sheet 2 · Marv</span></a>
+<a class="marv-fold-fig" href="/img/marv/papercraft-sheet1.jpg" data-fancybox="marv-fold" data-caption="Sheet 1: the finished model and the rocket"><img src="/img/marv/papercraft-sheet1.jpg" alt="First sheet: a photo of the finished paper Marv next to its rocket, and the cut-out parts of the rocket" loading="lazy"><span>Sheet 1: Rocket</span></a>
+<a class="marv-fold-fig" href="/img/marv/papercraft-sheet2.jpg" data-fancybox="marv-fold" data-caption="Sheet 2: Marv"><img src="/img/marv/papercraft-sheet2.jpg" alt="Second sheet: the cut-out parts of a paper Marv: head, ears, face, fur, neck, body, arms and tail" loading="lazy"><span>Sheet 2: Marv</span></a>
 </div>
 <p class="marv-fold-lead">The video shows the order in 28 seconds:</p>
 <video class="marv-fold-videoplayer" controls playsinline preload="metadata" poster="/img/marv/papercraft-video-poster.jpg" aria-label="Video: the paper Marv being assembled, part by part">

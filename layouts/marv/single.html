@@ -14,7 +14,7 @@
         {{ range $i, $s := .Params.sightings }}
         {{ $src := printf "img/marv/%s" $s.img | relURL }}
         <li>
-          <a href="{{ $src }}" data-fancybox="marv" data-caption="{{ $s.caption }}{{ with $s.artist }} · {{ $.Params.artist_label | default "Drawn by" }} {{ . }}{{ end }}">
+          <a href="{{ $src }}" data-fancybox="marv" data-caption="{{ $s.caption }}{{ with $s.artist }}, {{ $.Params.artist_label | default "drawn by" }} {{ . }}{{ end }}">
             <span class="marv-grid-no">No. {{ printf "%02d" (add $i 1) }}</span>
             <img src="{{ $src }}" alt="{{ $s.caption }}" loading="lazy"{{ if $s.pixel }} class="marv-pixel"{{ end }}>
             <span class="marv-grid-name">{{ $s.caption }}</span>
