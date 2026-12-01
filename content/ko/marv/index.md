@@ -102,6 +102,16 @@ sightings_text = "그동안 여러 작가가 마브를 그렸고, 그릴 때마�
   caption = "누워서"
 
 [[sightings]]
+  img = "charcoal.webp"
+  caption = "목탄으로"
+  artist = "Hyunbin Kim"
+
+[[sightings]]
+  img = "watercolour.webp"
+  caption = "수채화로"
+  artist = "Hyunbin Kim"
+
+[[sightings]]
   img = "simple_love.webp"
   caption = "단순해진 모습"
   artist = "Hyunbin Kim"

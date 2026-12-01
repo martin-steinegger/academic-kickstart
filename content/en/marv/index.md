@@ -101,6 +101,16 @@ sightings_text = "Over the years, several artists have drawn Marv, each a little
   caption = "Lying down"
 
 [[sightings]]
+  img = "charcoal.webp"
+  caption = "In charcoal"
+  artist = "Hyunbin Kim"
+
+[[sightings]]
+  img = "watercolour.webp"
+  caption = "In watercolour"
+  artist = "Hyunbin Kim"
+
+[[sightings]]
   img = "simple_love.webp"
   caption = "Simplified"
   artist = "Hyunbin Kim"
